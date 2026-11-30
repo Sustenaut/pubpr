@@ -34,5 +34,11 @@
   ],
   "own_hosts": [
     "sustenaut.eu"
+  ],
+  "other_secrets": [
+    {
+      "name": "DATA_APP_CLIENT_ID",
+      "reason": "The Sustenaut data reader GitHub App's client id, for actions/create-github-app-token's client-id (github.app-token, declared)"
+    }
   ]
 }
