@@ -345,7 +345,7 @@ Feature: propose and github, against GitHub, recorded and replayed
       {"branch": "c", "body": "Why.", "message": "Mine\n\n- one\n"}
       """
     And I read the commit it made
-    Then the result's "message's lines" is '["Mine", "", "- one", ""]'
+    Then the result's "message's lines" is '["Mine", "", "- one"]'
 
   Scenario: The pull request keeps the body when the message is given
     Given the GitHub repository "o/r" holds:

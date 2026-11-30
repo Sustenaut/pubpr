@@ -5,5 +5,10 @@ import * as cucumber from "@cucumber/cucumber";
 import { register } from "@sustenaut/pubtest";
 import { github } from "@sustenaut/integrations/testing/github.js";
 
+// The network a recording goes through, named: pubtest 0.4.1 takes the global fetch there
+// is at each call, and one scenario puts in globalThis a fetch that calls the recording,
+// which would call itself without end.
+const network = globalThis.fetch;
+
 cucumber.setDefaultTimeout(60_000);
-register(cucumber, { customers: [github] });
+register(cucumber, { customers: [github], network: { fetch: (...args) => network(...args) } });
