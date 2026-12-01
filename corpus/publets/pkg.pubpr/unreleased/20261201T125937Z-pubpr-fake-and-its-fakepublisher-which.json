@@ -1,4 +1,0 @@
-{
-  "category": "removed",
-  "change": "pubpr/fake and its fakePublisher(), which nothing uses any more: test through recorded answers instead (integrations' Caller on pubtest's record/replay harness); changeEntries, which only pubpr/fake shared, is no longer exported"
-}
