@@ -6,7 +6,7 @@
       "sonar-args": "-Dsonar.tests=test -Dsonar.exclusions=test/**"
     },
     "release": {
-      "pubrel": "0.7.1"
+      "pubrel": "0.9.1"
     }
   },
   "protect": {
@@ -34,5 +34,7 @@
     "terraform": "https://storage.sustenaut.eu/terraform",
     "pypi": "https://storage.sustenaut.eu/pypi"
   },
-  "pubtest": {"cassettes": true}
+  "pubtest": {
+    "cassettes": true
+  }
 }
