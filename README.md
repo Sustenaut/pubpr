@@ -119,22 +119,6 @@ It answers the parsed JSON, or the text with `{ raw: true }`, and sends a `body`
 as JSON. It throws the same `Error` as `propose`. A token that is a function is
 called for each request, so a new sign-in counts from the next one.
 
-## Testing what uses it
-
-`pubpr/fake` has a publisher with the same `propose`, which writes the would-be
-pull request to memory and never reaches the network:
-
-```js
-import { fakePublisher } from "pubpr/fake";
-
-const publisher = fakePublisher({ files: { "a.txt": "old\n" } });
-await publisher.propose({ repo: "o/r", branch: "b", title: "T", changes: { "a.txt": "new\n" } });
-publisher.proposals[0].changes; // { "a.txt": "new\n" }
-```
-
-`files` is what the repository already has, so that `"nothing to change"` comes
-back when it would from GitHub. It does not need a token.
-
 ## Developing
 
 ```sh
