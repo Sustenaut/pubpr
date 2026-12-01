@@ -14,7 +14,6 @@ import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { Caller } from "@sustenaut/integrations/caller.js";
 import { commit, repositories, token as recorderToken } from "@sustenaut/integrations/testing/github.js";
-import { callerOptions } from "@sustenaut/pubtest/cassettes";
 import { propose, github } from "../lib/pubpr.js";
 
 const REPO = "o/r";
@@ -32,7 +31,7 @@ const actual = (world, text) => text.split(`/repos/${REPO}`).join(`/repos/${real
 // would reach the network, so it refuses.
 function caller(world) {
   if (!world.pubtest.tape) throw new Error('the GitHub scenarios replay cassettes: pubrules.json sets "pubtest": {"cassettes": true} and @sustenaut/integrations is installed');
-  return (world.caller ??= new Caller("pubpr", "test", callerOptions(world.pubtest)));
+  return (world.caller ??= new Caller("pubpr", "test"));
 }
 
 // The token the code under test calls with: the recorder app's while recording, a
