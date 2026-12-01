@@ -1,0 +1,4 @@
+{
+  "category": "internal",
+  "change": "The tests move to pubtest 0.5.0: the scenario's clock reaches the suite's Caller by itself, so callerOptions goes"
+}
