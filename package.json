@@ -5,8 +5,7 @@
   "license": "Apache-2.0",
   "type": "module",
   "exports": {
-    ".": "./lib/pubpr.js",
-    "./fake": "./lib/fake.js"
+    ".": "./lib/pubpr.js"
   },
   "files": [
     "lib"
