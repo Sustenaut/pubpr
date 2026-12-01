@@ -1,0 +1,4 @@
+{
+  "category": "internal",
+  "change": "The tests move to pubtest 0.4.2, so the suite no longer names the network a recording goes through"
+}
