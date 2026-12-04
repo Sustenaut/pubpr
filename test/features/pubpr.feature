@@ -248,11 +248,40 @@ Feature: propose and github, against GitHub, recorded and replayed
     And the result's "written" is '<written>'
 
     Examples:
-      | name                                | files                | changes                                | written                       |
-      | No changes                          | {"a.txt": "old\\n"}  | {}                                     | []                            |
-      | A file that already has that text   | {"a.txt": "same\\n"} | {"a.txt": "same\\n"}                   | ["POST /repos/o/r/git/trees"] |
-      | A delete of a file that isn't there | {"a.txt": "old\\n"}  | {"gone.txt": null}                     | []                            |
-      | Both                                | {"a.txt": "same\\n"} | {"a.txt": "same\\n", "gone.txt": null} | ["POST /repos/o/r/git/trees"] |
+      | name                                | files                | changes                                | written |
+      | No changes                          | {"a.txt": "old\\n"}  | {}                                     | []      |
+      | A file that already has that text   | {"a.txt": "same\\n"} | {"a.txt": "same\\n"}                   | []      |
+      | A delete of a file that isn't there | {"a.txt": "old\\n"}  | {"gone.txt": null}                     | []      |
+      | Both                                | {"a.txt": "same\\n"} | {"a.txt": "same\\n", "gone.txt": null} | []      |
+
+  Scenario: Proposing what the repository holds already writes nothing, so a second proposal is harmless
+    Given the GitHub repository "o/r" holds:
+      """
+      {"a.txt": "same\n", "b.txt": "keep\n"}
+      """
+    When I propose:
+      """
+      {"changes": {"a.txt": "same\n", "b.txt": "keep\n", "gone.txt": null}}
+      """
+    Then the result's "status" is "nothing to change"
+    And the "github" integration wrote nothing
+
+  Scenario: A proposal that changes a file writes one tree, holding that file, and opens one pull request
+    Given the GitHub repository "o/r" holds:
+      """
+      {"a.txt": "old\n", "b.txt": "keep\n"}
+      """
+    When I propose:
+      """
+      {"changes": {"a.txt": "new\n", "b.txt": "keep\n"}}
+      """
+    Then the result's "status" is "opened"
+    And the "github" integration was asked "POST /repos/o/r/git/trees" 1 times
+    And the "github" integration was asked "POST /repos/o/r/git/trees" once with:
+      """
+      {"tree": [{"path": "a.txt", "content": "new\n"}]}
+      """
+    And the "github" integration was asked "POST /repos/o/r/pulls" 1 times
 
   Scenario: A delete of a missing file doesn't stop the rest
     Given the GitHub repository "o/r" holds:
