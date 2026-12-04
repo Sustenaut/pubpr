@@ -65,9 +65,9 @@ It answers one of:
 ```
 
 `"nothing to change"` means the repository already has every change: each file
-has that text, and each deleted file is gone. Then there is no commit, branch or
-pull request. (GitHub does keep the tree object pubpr made to find that out. No
-ref points at it.)
+has that text, and each deleted file is gone. pubpr tells by reading each changed
+file, and then writes nothing at all: no tree, commit, branch or pull
+request. So proposing the same content twice is harmless.
 
 Anything GitHub refuses throws an `Error` with the response's `status` and a
 message saying what GitHub said.
