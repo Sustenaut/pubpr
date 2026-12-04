@@ -1,4 +1,4 @@
 {
   "category": "changed",
-  "change": "propose writes nothing at all when the repository already holds every change: it reads each changed file's blob sha and leaves out a change the file has, so no tree is posted, where before it posted one and then found it unchanged; a second proposal of the same content is harmless"
+  "change": "propose writes nothing at all when the repository already holds every change: it reads each changed file and leaves out a change the file has, so no tree is posted, where before it posted one and then found it unchanged; a second proposal of the same content is harmless"
 }
