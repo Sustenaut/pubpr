@@ -2,7 +2,7 @@
   "claims": {
     "identity": {
       "class": "archival",
-      "content": "pubpr 0.2.0 is released as v0.2.0 from commit f8b47749dc0559d2b7c190317dddd79fdbc66fb1.",
+      "content": "pubpr 0.3.0 is released as v0.3.0 from commit 3662675881624b423c721b99842b8c44b084684c.",
       "data": {
         "columns": [
           {
@@ -27,25 +27,25 @@
         "rows": [
           [
             "pubpr",
-            "0.2.0",
+            "0.3.0",
             "",
             "",
-            "v0.2.0",
-            "f8b47749dc0559d2b7c190317dddd79fdbc66fb1"
+            "v0.3.0",
+            "3662675881624b423c721b99842b8c44b084684c"
           ]
         ]
       },
-      "scope": "the published release v0.2.0 of pubpr",
+      "scope": "the published release v0.3.0 of pubpr",
       "sources": [
         {
           "ref": "pubpr",
-          "revision": "f8b47749dc0559d2b7c190317dddd79fdbc66fb1"
+          "revision": "3662675881624b423c721b99842b8c44b084684c"
         }
       ]
     },
     "release": {
       "class": "archival",
-      "content": "pubpr 0.2.0 was released on 2026-12-01 from commit f8b47749dc0559d2b7c190317dddd79fdbc66fb1 with these changes.",
+      "content": "pubpr 0.3.0 was released on 2026-12-04 from commit 3662675881624b423c721b99842b8c44b084684c with these changes.",
       "data": {
         "columns": [
           {
@@ -58,51 +58,31 @@
         "rows": [
           [
             "internal",
-            "The tests are Gherkin scenarios, run by cucumber-js (and c8 for coverage); no change to the package itself"
-          ],
-          [
-            "internal",
-            "pubkit is now pubrules: the repository runs on pubrules 0.43.0 (pubrules.json, ./pubrules, the managed workflows and test pins)"
-          ],
-          [
-            "internal",
-            "The suite's scenarios are Given/When/Then on pubtest's steps"
-          ],
-          [
-            "internal",
-            "The GitHub scenarios replay cassettes recorded against the GitHub test org, through integrations' Caller on pubtest 0.3.0's record/replay harness, in place of the fake GitHub; pubpr/fake is unchanged"
+            "The tests move to pubtest 0.5.0: the scenario's clock reaches the suite's Caller by itself, so callerOptions goes"
           ],
           [
             "internal",
             "Update npm packages within their ranges"
           ],
           [
-            "internal",
-            "The tests move to pubtest 0.4.2, so the suite no longer names the network a recording goes through"
-          ],
-          [
-            "internal",
-            "The tests move to integrations 0.19.0, which never writes a private file's download token in a recording, and pubtest 0.4.3"
-          ],
-          [
-            "removed",
-            "pubpr/fake and its fakePublisher(), which nothing uses any more: test through recorded answers instead (integrations' Caller on pubtest's record/replay harness); changeEntries, which only pubpr/fake shared, is no longer exported"
+            "changed",
+            "propose writes nothing at all when the repository already holds every change: it reads each changed file and leaves out a change the file has, so no tree is posted, where before it posted one and then found it unchanged; a second proposal of the same content is harmless"
           ]
         ]
       },
       "depends": [
         "#identity"
       ],
-      "scope": "the published release v0.2.0 of pubpr",
+      "scope": "the published release v0.3.0 of pubpr",
       "sources": [
         {
           "ref": "pubpr",
-          "revision": "f8b47749dc0559d2b7c190317dddd79fdbc66fb1"
+          "revision": "3662675881624b423c721b99842b8c44b084684c"
         }
       ]
     }
   },
-  "created": "2026-12-01T00:00:00Z",
+  "created": "2026-12-04T00:00:00Z",
   "sections": [
     {
       "heading": "Identity",

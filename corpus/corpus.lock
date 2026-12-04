@@ -3,8 +3,8 @@
   "corpus": {
     "domain": "pub:sha2-256:mq4f4hjksmujhqsenlboul4pmc3anscwm3fw5jctbufm4fvwvnbq",
     "generation": {
-      "cid": "pub:sha2-256:eni2vdyu624z3bomfau2hb2bxhehrtlafdyun3vwc5w3op5nlyia",
-      "index": 2
+      "cid": "pub:sha2-256:4d4xnskti6xrxvtv7nhbjify3usapmthcmdjnirx2ars2ctzi4mq",
+      "index": 3
     },
     "imports": {},
     "key": "pub:sha2-256:lhprg7672pdiicz226jedz2oyfvl7xl7i6dzdnl2kanjz5an5d5a",
@@ -18,8 +18,8 @@
     ]
   },
   "publets": [
-    {"slug": "pkg.pubpr", "kind": "doc", "tag": "PKG-PUBPRL-10-2026", "source": "publets/pkg.pubpr", "cid": "pub:sha2-256:mskcfdpcccqicy4kwkjsnkdz6mmzuq2ub7rwaoz2sa774u4eotza", "genesis": "pub:sha2-256:5qb5kxtuwmnvdsmjsz5g3xkd7yxshv55bcztidmgqn6ydnduqa7a", "deps": ["pkg.pubpr#identity", "pkg.pubpr#release"]},
-    {"slug": "pkg.pubpr#identity", "kind": "claim", "source": "publets/pkg.pubpr", "cid": "pub:sha2-256:egq7cfrq6aliwnbpovjctstss2gvjw4f4o5xewrxg2twsviyjjkq", "genesis": "pub:sha2-256:wzz3fqhdij6l2yzcpgwj5jod2gny7c5ctxv6iryxbtgtgvglmsoa", "deps": []},
-    {"slug": "pkg.pubpr#release", "kind": "claim", "source": "publets/pkg.pubpr", "cid": "pub:sha2-256:juaj4gypy2bjbb5dzehbrarn2llzn6cyovmhn6rz2soif3gp56wq", "genesis": "pub:sha2-256:ly564d7iazee7pr5iijzjkurimipo5pox6bqddeqxorme4sunkmq", "deps": ["pkg.pubpr#identity"]}
+    {"slug": "pkg.pubpr", "kind": "doc", "tag": "PKG-PUBPRL-10-2026", "source": "publets/pkg.pubpr", "cid": "pub:sha2-256:o56txenpk7z7id735obb2arvhzdqd6dw2z42eyqtvlztlv5ax3ga", "genesis": "pub:sha2-256:5qb5kxtuwmnvdsmjsz5g3xkd7yxshv55bcztidmgqn6ydnduqa7a", "deps": ["pkg.pubpr#identity", "pkg.pubpr#release"]},
+    {"slug": "pkg.pubpr#identity", "kind": "claim", "source": "publets/pkg.pubpr", "cid": "pub:sha2-256:kkwugndqz6qktanedgb72pqj6e766uwe6kbsmhimsyljv3neycba", "genesis": "pub:sha2-256:wzz3fqhdij6l2yzcpgwj5jod2gny7c5ctxv6iryxbtgtgvglmsoa", "deps": []},
+    {"slug": "pkg.pubpr#release", "kind": "claim", "source": "publets/pkg.pubpr", "cid": "pub:sha2-256:svopohpwkymauub5aij6u4eygmypvf24rbunfn2aa6nne6haz4ba", "genesis": "pub:sha2-256:ly564d7iazee7pr5iijzjkurimipo5pox6bqddeqxorme4sunkmq", "deps": ["pkg.pubpr#identity"]}
   ]
 }
