@@ -18,5 +18,11 @@
       "lib/pubpr.js"
     ]
   },
-  "key": "pub:sha2-256:lhprg7672pdiicz226jedz2oyfvl7xl7i6dzdnl2kanjz5an5d5a"
+  "key": "pub:sha2-256:lhprg7672pdiicz226jedz2oyfvl7xl7i6dzdnl2kanjz5an5d5a",
+  "keys": {
+    "schryer": [
+      "pub:sha2-256:lhprg7672pdiicz226jedz2oyfvl7xl7i6dzdnl2kanjz5an5d5a",
+      "pub:sha2-384:a735ykatvtifcqkl2iarfs4oxuurfxlfmtnpe3xu27lfakuqgtgbsbfpkjpz4vkwms6ausmep2y3a"
+    ]
+  }
 }
