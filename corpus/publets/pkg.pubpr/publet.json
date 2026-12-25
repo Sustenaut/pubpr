@@ -2,7 +2,7 @@
   "claims": {
     "identity": {
       "class": "archival",
-      "content": "pubpr 0.3.0 is released as v0.3.0 from commit 3662675881624b423c721b99842b8c44b084684c.",
+      "content": "pubpr 0.3.1 is released as v0.3.1 from commit 6f2acdbdb6a679659ca2be80cfe80d14c307027d.",
       "data": {
         "columns": [
           {
@@ -27,25 +27,25 @@
         "rows": [
           [
             "pubpr",
-            "0.3.0",
+            "0.3.1",
             "",
             "",
-            "v0.3.0",
-            "3662675881624b423c721b99842b8c44b084684c"
+            "v0.3.1",
+            "6f2acdbdb6a679659ca2be80cfe80d14c307027d"
           ]
         ]
       },
-      "scope": "the published release v0.3.0 of pubpr",
+      "scope": "the published release v0.3.1 of pubpr",
       "sources": [
         {
           "ref": "pubpr",
-          "revision": "3662675881624b423c721b99842b8c44b084684c"
+          "revision": "6f2acdbdb6a679659ca2be80cfe80d14c307027d"
         }
       ]
     },
     "release": {
       "class": "archival",
-      "content": "pubpr 0.3.0 was released on 2026-12-04 from commit 3662675881624b423c721b99842b8c44b084684c with these changes.",
+      "content": "pubpr 0.3.1 was released on 2026-12-25 from commit 6f2acdbdb6a679659ca2be80cfe80d14c307027d with these changes.",
       "data": {
         "columns": [
           {
@@ -58,31 +58,137 @@
         "rows": [
           [
             "internal",
-            "The tests move to pubtest 0.5.0: the scenario's clock reaches the suite's Caller by itself, so callerOptions goes"
+            "Update npm packages within their ranges"
           ],
           [
             "internal",
             "Update npm packages within their ranges"
           ],
           [
-            "changed",
-            "propose writes nothing at all when the repository already holds every change: it reads each changed file and leaves out a change the file has, so no tree is posted, where before it posted one and then found it unchanged; a second proposal of the same content is harmless"
+            "internal",
+            "Pin dev dependency minimatch to 11.0.10 (GHSA-3924-r96c-gp9w)"
+          ],
+          [
+            "internal",
+            "Update npm packages within their ranges"
+          ],
+          [
+            "internal",
+            "Update npm packages within their ranges"
+          ],
+          [
+            "security",
+            "Raise locked dependencies to the fleet's advisory floors"
+          ],
+          [
+            "internal",
+            "Update npm packages within their ranges"
+          ],
+          [
+            "internal",
+            "Update npm packages within their ranges"
+          ],
+          [
+            "internal",
+            "Update npm packages within their ranges"
+          ],
+          [
+            "internal",
+            "Update npm packages within their ranges"
+          ],
+          [
+            "internal",
+            "Update npm packages within their ranges"
+          ],
+          [
+            "internal",
+            "Update npm packages within their ranges"
           ]
         ]
       },
       "depends": [
         "#identity"
       ],
-      "scope": "the published release v0.3.0 of pubpr",
+      "scope": "the published release v0.3.1 of pubpr",
       "sources": [
         {
           "ref": "pubpr",
-          "revision": "3662675881624b423c721b99842b8c44b084684c"
+          "revision": "6f2acdbdb6a679659ca2be80cfe80d14c307027d"
+        }
+      ]
+    },
+    "security": {
+      "class": "archival",
+      "content": "pubpr 0.3.1 passed these security checks before release on 2026-12-25.",
+      "data": {
+        "columns": [
+          {
+            "name": "kind"
+          },
+          {
+            "name": "name"
+          },
+          {
+            "name": "command"
+          },
+          {
+            "name": "tool"
+          },
+          {
+            "name": "result"
+          }
+        ],
+        "rows": [
+          [
+            "approval",
+            "approved_by",
+            "",
+            "",
+            "schryer"
+          ],
+          [
+            "approval",
+            "approval",
+            "",
+            "",
+            "https://github.com/Sustenaut/release-controlplane/actions/runs/51759848916"
+          ],
+          [
+            "approval",
+            "approved_plan",
+            "",
+            "",
+            "c92c4b5328a32c2639656ebc30ded125b7efe8f8a525117d0127d37e4bc9ac01"
+          ],
+          [
+            "approval",
+            "approved_sha",
+            "",
+            "",
+            "6f2acdbdb6a679659ca2be80cfe80d14c307027d"
+          ],
+          [
+            "approval",
+            "cut_sha",
+            "",
+            "",
+            "6f2acdbdb6a679659ca2be80cfe80d14c307027d"
+          ]
+        ]
+      },
+      "depends": [
+        "#identity"
+      ],
+      "scope": "the published release v0.3.1 of pubpr",
+      "sources": [
+        {
+          "ref": "pubpr",
+          "revision": "6f2acdbdb6a679659ca2be80cfe80d14c307027d"
         }
       ]
     }
   },
-  "created": "2026-12-04T00:00:00Z",
+  "created": "2026-12-25T00:00:00Z",
   "sections": [
     {
       "heading": "Identity",
@@ -97,6 +203,14 @@
       "items": [
         {
           "ref": "#release"
+        }
+      ]
+    },
+    {
+      "heading": "Security",
+      "items": [
+        {
+          "ref": "#security"
         }
       ]
     }
