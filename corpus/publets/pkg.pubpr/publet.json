@@ -2,7 +2,7 @@
   "claims": {
     "identity": {
       "class": "archival",
-      "content": "pubpr 0.3.1 is released as v0.3.1 from commit 6f2acdbdb6a679659ca2be80cfe80d14c307027d.",
+      "content": "pubpr 0.3.2 is released as v0.3.2 from commit 4d31a131fc7c482282f12a83b7b95432e8eaf922.",
       "data": {
         "columns": [
           {
@@ -27,25 +27,25 @@
         "rows": [
           [
             "pubpr",
-            "0.3.1",
+            "0.3.2",
             "",
             "",
-            "v0.3.1",
-            "6f2acdbdb6a679659ca2be80cfe80d14c307027d"
+            "v0.3.2",
+            "4d31a131fc7c482282f12a83b7b95432e8eaf922"
           ]
         ]
       },
-      "scope": "the published release v0.3.1 of pubpr",
+      "scope": "the published release v0.3.2 of pubpr",
       "sources": [
         {
           "ref": "pubpr",
-          "revision": "6f2acdbdb6a679659ca2be80cfe80d14c307027d"
+          "revision": "4d31a131fc7c482282f12a83b7b95432e8eaf922"
         }
       ]
     },
     "release": {
       "class": "archival",
-      "content": "pubpr 0.3.1 was released on 2026-12-25 from commit 6f2acdbdb6a679659ca2be80cfe80d14c307027d with these changes.",
+      "content": "pubpr 0.3.2 was released on 2026-12-30 from commit 4d31a131fc7c482282f12a83b7b95432e8eaf922 with these changes.",
       "data": {
         "columns": [
           {
@@ -61,65 +61,25 @@
             "Update npm packages within their ranges"
           ],
           [
-            "internal",
-            "Update npm packages within their ranges"
-          ],
-          [
-            "internal",
-            "Pin dev dependency minimatch to 11.0.10 (GHSA-3924-r96c-gp9w)"
-          ],
-          [
-            "internal",
-            "Update npm packages within their ranges"
-          ],
-          [
-            "internal",
-            "Update npm packages within their ranges"
-          ],
-          [
             "security",
             "Raise locked dependencies to the fleet's advisory floors"
-          ],
-          [
-            "internal",
-            "Update npm packages within their ranges"
-          ],
-          [
-            "internal",
-            "Update npm packages within their ranges"
-          ],
-          [
-            "internal",
-            "Update npm packages within their ranges"
-          ],
-          [
-            "internal",
-            "Update npm packages within their ranges"
-          ],
-          [
-            "internal",
-            "Update npm packages within their ranges"
-          ],
-          [
-            "internal",
-            "Update npm packages within their ranges"
           ]
         ]
       },
       "depends": [
         "#identity"
       ],
-      "scope": "the published release v0.3.1 of pubpr",
+      "scope": "the published release v0.3.2 of pubpr",
       "sources": [
         {
           "ref": "pubpr",
-          "revision": "6f2acdbdb6a679659ca2be80cfe80d14c307027d"
+          "revision": "4d31a131fc7c482282f12a83b7b95432e8eaf922"
         }
       ]
     },
     "security": {
       "class": "archival",
-      "content": "pubpr 0.3.1 passed these security checks before release on 2026-12-25.",
+      "content": "pubpr 0.3.2 passed these security checks before release on 2026-12-30.",
       "data": {
         "columns": [
           {
@@ -151,44 +111,44 @@
             "approval",
             "",
             "",
-            "https://github.com/Sustenaut/release-controlplane/actions/runs/51759848916"
+            "https://github.com/Sustenaut/release-controlplane/actions/runs/52712953197"
           ],
           [
             "approval",
             "approved_plan",
             "",
             "",
-            "c92c4b5328a32c2639656ebc30ded125b7efe8f8a525117d0127d37e4bc9ac01"
+            "2dd3ae3acf3cc0841c491d5a95e6349a0cbffc1d0eb1f2fff6c256ed58ba6d53"
           ],
           [
             "approval",
             "approved_sha",
             "",
             "",
-            "6f2acdbdb6a679659ca2be80cfe80d14c307027d"
+            "4d31a131fc7c482282f12a83b7b95432e8eaf922"
           ],
           [
             "approval",
             "cut_sha",
             "",
             "",
-            "6f2acdbdb6a679659ca2be80cfe80d14c307027d"
+            "4d31a131fc7c482282f12a83b7b95432e8eaf922"
           ]
         ]
       },
       "depends": [
         "#identity"
       ],
-      "scope": "the published release v0.3.1 of pubpr",
+      "scope": "the published release v0.3.2 of pubpr",
       "sources": [
         {
           "ref": "pubpr",
-          "revision": "6f2acdbdb6a679659ca2be80cfe80d14c307027d"
+          "revision": "4d31a131fc7c482282f12a83b7b95432e8eaf922"
         }
       ]
     }
   },
-  "created": "2026-12-25T00:00:00Z",
+  "created": "2026-12-30T00:00:00Z",
   "sections": [
     {
       "heading": "Identity",
