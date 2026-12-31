@@ -2,7 +2,7 @@
   "claims": {
     "identity": {
       "class": "archival",
-      "content": "pubpr 0.3.2 is released as v0.3.2 from commit 4d31a131fc7c482282f12a83b7b95432e8eaf922.",
+      "content": "pubpr 0.3.3 is released as v0.3.3 from commit 2b5813bad0d3df6f4aa273b6a8a3ce0b7420b00e.",
       "data": {
         "columns": [
           {
@@ -27,25 +27,25 @@
         "rows": [
           [
             "pubpr",
-            "0.3.2",
+            "0.3.3",
             "",
             "",
-            "v0.3.2",
-            "4d31a131fc7c482282f12a83b7b95432e8eaf922"
+            "v0.3.3",
+            "2b5813bad0d3df6f4aa273b6a8a3ce0b7420b00e"
           ]
         ]
       },
-      "scope": "the published release v0.3.2 of pubpr",
+      "scope": "the published release v0.3.3 of pubpr",
       "sources": [
         {
           "ref": "pubpr",
-          "revision": "4d31a131fc7c482282f12a83b7b95432e8eaf922"
+          "revision": "2b5813bad0d3df6f4aa273b6a8a3ce0b7420b00e"
         }
       ]
     },
     "release": {
       "class": "archival",
-      "content": "pubpr 0.3.2 was released on 2026-12-30 from commit 4d31a131fc7c482282f12a83b7b95432e8eaf922 with these changes.",
+      "content": "pubpr 0.3.3 was released on 2026-12-31 from commit 2b5813bad0d3df6f4aa273b6a8a3ce0b7420b00e with these changes.",
       "data": {
         "columns": [
           {
@@ -57,29 +57,25 @@
         ],
         "rows": [
           [
-            "internal",
-            "Update npm packages within their ranges"
-          ],
-          [
             "security",
-            "Raise locked dependencies to the fleet's advisory floors"
+            "Move glob, used by the coverage tool, to 15.0.17, past its advisories"
           ]
         ]
       },
       "depends": [
         "#identity"
       ],
-      "scope": "the published release v0.3.2 of pubpr",
+      "scope": "the published release v0.3.3 of pubpr",
       "sources": [
         {
           "ref": "pubpr",
-          "revision": "4d31a131fc7c482282f12a83b7b95432e8eaf922"
+          "revision": "2b5813bad0d3df6f4aa273b6a8a3ce0b7420b00e"
         }
       ]
     },
     "security": {
       "class": "archival",
-      "content": "pubpr 0.3.2 passed these security checks before release on 2026-12-30.",
+      "content": "pubpr 0.3.3 passed these security checks before release on 2026-12-31.",
       "data": {
         "columns": [
           {
@@ -111,44 +107,44 @@
             "approval",
             "",
             "",
-            "https://github.com/Sustenaut/release-controlplane/actions/runs/52712953197"
+            "https://github.com/Sustenaut/release-controlplane/actions/runs/52918819943"
           ],
           [
             "approval",
             "approved_plan",
             "",
             "",
-            "2dd3ae3acf3cc0841c491d5a95e6349a0cbffc1d0eb1f2fff6c256ed58ba6d53"
+            "fe1f8a88e61f05de614b61f910b172c686c772aea4c4e2a7dd9d36ba2f215e9c"
           ],
           [
             "approval",
             "approved_sha",
             "",
             "",
-            "4d31a131fc7c482282f12a83b7b95432e8eaf922"
+            "2b5813bad0d3df6f4aa273b6a8a3ce0b7420b00e"
           ],
           [
             "approval",
             "cut_sha",
             "",
             "",
-            "4d31a131fc7c482282f12a83b7b95432e8eaf922"
+            "2b5813bad0d3df6f4aa273b6a8a3ce0b7420b00e"
           ]
         ]
       },
       "depends": [
         "#identity"
       ],
-      "scope": "the published release v0.3.2 of pubpr",
+      "scope": "the published release v0.3.3 of pubpr",
       "sources": [
         {
           "ref": "pubpr",
-          "revision": "4d31a131fc7c482282f12a83b7b95432e8eaf922"
+          "revision": "2b5813bad0d3df6f4aa273b6a8a3ce0b7420b00e"
         }
       ]
     }
   },
-  "created": "2026-12-30T00:00:00Z",
+  "created": "2026-12-31T00:00:00Z",
   "sections": [
     {
       "heading": "Identity",
